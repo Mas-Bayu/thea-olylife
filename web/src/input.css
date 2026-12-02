@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+    --color-alabaster: #DAD7CD;
+    --color-sage: #A3B18A;
+    --color-fern: #588157;
+    --color-hunter: #3A5A40;
+    --color-pine: #344E41;
+    --color-gold: #C8963E;
+    --color-gold-dark: #B0802E;
+}
+
+@source "../main.html";

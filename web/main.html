@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Distributor resmi OlyLife Indonesia. Dapatkan alat terapi OlyLife Tera-P90 & P90+ original dengan garansi resmi dan konsultasi gratis bersama Dorothea." />
+  <title>OlyLife Indonesia - Dorothea | Solusi Terapi Sel Holistik</title>
+  <link rel="icon" type="image/png" sizes="192x192" href="../pictures/favicon.png" />
+  <link rel="apple-touch-icon" href="../pictures/favicon.png" />
+
+  <!-- Compiled Tailwind CSS v4 -->
+  <link rel="stylesheet" href="./css/output.css" />
+  <!-- Custom utilities & animations -->
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body class="bg-alabaster text-pine antialiased selection:bg-gold selection:text-pine">
+
+  <!-- ==================== NAV BAR ==================== -->
+   <nav class="sticky top-0 z-40 bg-alabaster/95 backdrop-blur-md border-b border-sage/50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+        <!--Olylife Logo-->
+        <a href="#" class="inline-flex items-center gap-2.5 group shrink-0" aria-label="OlyLife Beranda">
+          <svg class="w-8 h-8 text-gold transition-transfrom duration-200 group-hover:scale-105" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="18" y="3" width="10.6" height="10.6" rx="2" transform="rotate(45 18 3)" />
+            <rect x="10.5" y="10.5" width="10.6" height="10.6" rx="2" transform="rotate(45 10.5 10.5)" />
+            <rect x="25.5" y="10.5" width="10.6" height="10.6" rx="2" transform="rotate(45 25.5 10.5)" />
+            <rect x="18" y="18" width="10.6" height="10.6" rx="2" transform="rotate(45 18 18)" />
+          </svg>
+          <span class="px-2.5 py-0.5 rounded-full border-2 border-gold text-gold font-extrabold text-base tracking-light">
+            OlyLife
+          </span>
+        </a>
+
+        <!-- Desktop Links-->
+         <div class="hidden lg:flex items-center gap-6 text-sm font-medium text-pine">
+          <a href="#produk" class="hover:text-gold transition">Produk</a>
+          <a href="#teknologi" class="hover:text-gold transition">Teknologi</a>
+          <a href="#cara-kerja" class="hover:text-gold transition">Cara Kerja</a>
+          <a href="#cara-pakai" class="hover:text-gold transition">Cara Pakai</a>
+          <a href="#manfaat" class="hover:text-gold transition">Manfaat</a>
+          <a href="#testimoni" class="hover:text-gold transition">Testimoni</a>
+          <a href="#faq" class="hover:text-gold transition">FAQ</a>
+         </div>
+
+        <!-- Desktop CTA + Mobile Hamburger Button -->
+          <div class="flex items-center gap-2.5">
+            <button
+              type="button"
+              data-wa-message="Halo Dorothea, saya mengunjungi website OlyLife dan ingin konsultasi sekarang."
+              class="wa-cta px-4 py-2 rounded-full bg-gold hover:bg-gold-dark text-pine font-bold text-xs sm:text-sm shadow-sm transition cursor-pointer"
+            >
+              Hubungi Sekarang
+            </button>
+
+            <button
+              type="button"
+              id="mobile-menu-btn"
+              aria-label="Buka menu navigasi"
+              aria-expanded="false"
+              aria-controls="mobile-menu-drawer"
+              class="lg:hidden p-2 rounded-lg text-pine hover:bg-sage/30 transition cursor-pointer"
+            >
+              <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+               <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+             </svg>
+              <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Hamburger Drawer -->
+         <div id="mobile-menu-drawer" class="hidden lg:hidden bg-alabaster border-t border-sage/50 px-5 py-4 shadow-lg">
+          <div class="flex flex-col space-y-1 text-sm font-semibold text-pine">
+            <a href="#produk" class="mobile-nav-link py-2.5 px-3 rounded-lg hover:bg-sage/25 transition">Produk</a>
+            <a href="#teknologi" class="mobile-nav-link py-2.5 px-3 rounded-lg hover:bg-sage/25 transition">Teknologi</a>
+            <a href="#cara-kerja" class="mobile-nav-link py-2.5 px-3 rounded-lg hover:bg-sage/25 transition">Cara Kerja</a>
+            <a href="#cara-pakai" class="mobile-nav-link py-2.5 px-3 rounded-lg hover:bg-sage/25 transition">Cara Pakai</a>
+            <a href="#manfaat" class="mobile-nav-link py-2.5 px-3 rounded-lg hover:bg-sage/25 transition">Manfaat</a>
+            <a href="#testimoni" class="mobile-nav-link py-2.5 px-3 rounded-lg hover:bg-sage/25 transition">Testimoni</a>
+            <a href="#faq" class="mobile-nav-link py-2.5 px-3 rounded-lg hover:bg-sage/25 transition">FAQ</a>
+          </div>
+         </div>
+   </nav>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <header class="bg-pine text-alabaster relative overflow-hidden">
+    <div class="max-w-5xl mx-auto px-5 pt-8 pb-14 text-center">
+      <!-- Top Brand Bar -->
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-hunter/80 border border-sage/30 text-xs font-medium tracking-wider uppercase mb-6">
+        <span class="w-2 h-2 rounded-full bg-sage"></span>
+        Distributor Resmi OlyLife Indonesia
+      </div>
+
+      <!-- Headline -->
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight leading-tight max-w-3xl mx-auto">
+        OlyLife Tera-P90 &amp; P90+
+        <span class="block text-gold mt-1 text-2xl sm:text-3xl md:text-4xl font-semibold">
+          Solusi Kesehatan Holistik dari Tingkat Sel
+        </span>
+      </h1>
+
+      <!-- Distributor Portrait Placeholder -->
+      <div class="mt-8 mb-6 flex justify-center">
+        <div class="relative w-36 h-36 sm:w-44 sm:h-44 rounded-full p-1 bg-gradient-to-b from-sage to-fern shadow-xl">
+          <img
+            src="../pictures/dorothea-profile.jpg"
+            alt="Dorothea - Konsultan & Distributor Resmi OlyLife"
+            class="w-full h-full object-cover rounded-full bg-hunter"
+          />
+        </div>
+      </div>
+
+      <p class="text-sm sm:text-base text-alabaster/90 max-w-xl mx-auto leading-relaxed">
+        Konsultasi langsung bersama <strong class="text-white font-semibold">Dorothea</strong> untuk memilih perangkat terapi gelombang Terahertz dan PEMF yang tepat bagi pemulihan dan vitalitas keluarga Anda.
+      </p>
+
+      <!-- Hero CTA Buttons -->
+      <div class="mt-7 flex flex-col sm:flex-row items-center justify-center gap-3.5">
+        <button
+          type="button"
+          data-wa-message="Halo Dorothea, saya tertarik konsultasi mengenai alat terapi OlyLife Tera-P90 / P90+. Boleh minta info lengkapnya?"
+          class="wa-cta w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-gold hover:bg-gold-dark text-pine font-bold text-sm sm:text-base shadow-lg transition cursor-pointer"
+        >
+          <!-- WhatsApp SVG -->
+          <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.52 3.48A11.86 11.86 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.74 1.46h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.47-8.41ZM12.08 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 7c0 5.45-4.44 9.88-9.87 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+          </svg>
+          Konsultasi Gratis via WhatsApp
+        </button>
+
+        <a
+          href="#produk"
+          class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-hunter/70 hover:bg-hunter border border-sage/40 text-alabaster font-medium text-sm sm:text-base transition"
+        >
+          Bandingkan Produk
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+          </svg>
+        </a>
+      </div>
+
+      <!-- Product Preview Cards -->
+      <div class="mt-10 grid grid-cols-2 gap-3.5 sm:gap-6 max-w-xl mx-auto">
+        <a href="#produk" class="group bg-alabaster text-pine rounded-2xl p-3 sm:p-4 shadow-md hover:-translate-y-1 transition">
+          <div class="aspect-square rounded-xl bg-white overflow-hidden mb-2.5 flex items-center justify-center">
+            <img src="../pictures/tera-p90.png" alt="OlyLife Tera-P90" class="w-full h-full object-contain p-2 group-hover:scale-105 transition" />
+          </div>
+          <p class="text-xs sm:text-sm font-bold text-pine">OlyLife Tera-P90</p>
+          <p class="text-[11px] sm:text-xs text-hunter">Terapi Harian Keluarga</p>
+        </a>
+
+        <a href="#produk" class="group bg-alabaster text-pine rounded-2xl p-3 sm:p-4 shadow-md hover:-translate-y-1 transition">
+          <div class="aspect-square rounded-xl bg-white overflow-hidden mb-2.5 flex items-center justify-center">
+            <img src="../pictures/tera-p90-plus.png" alt="OlyLife Tera-P90+" class="w-full h-full object-contain p-2 group-hover:scale-105 transition" />
+          </div>
+          <p class="text-xs sm:text-sm font-bold text-pine">OlyLife Tera-P90+</p>
+          <p class="text-[11px] sm:text-xs text-hunter">Edisi Upgrade &amp; Intensif</p>
+        </a>
+      </div>
+
+      <!-- Trust Indicators -->
+      <div class="mt-10 pt-8 border-t border-sage/25 grid grid-cols-3 gap-2 max-w-2xl mx-auto text-center">
+        <div>
+          <p class="text-lg sm:text-2xl font-bold text-gold">100%</p>
+          <p class="text-[11px] sm:text-xs text-white uppercase tracking-wide">Produk Original</p>
+        </div>
+        <div>
+          <p class="text-lg sm:text-2xl font-bold text-gold">Garansi</p>
+          <p class="text-[11px] sm:text-xs text-white uppercase tracking-wide">Resmi OlyLife</p>
+        </div>
+        <div>
+          <p class="text-lg sm:text-2xl font-bold text-gold">1-on-1</p>
+          <p class="text-[11px] sm:text-xs text-white uppercase tracking-wide">Panduan Pemakaian</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== PRODUCT COMPARISON ==================== -->
+  <section id="produk" class="scroll-mt-20 py-14 sm:py-20 px-5">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-semibold uppercase tracking-widest text-fern">Pilihan Perangkat</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-pine mt-1">Dua Pilihan Sesuai Kebutuhan Anda</h2>
+        <p class="text-sm sm:text-base text-hunter mt-2">
+          Keduanya menggabungkan gelombang Terahertz dan PEMF. Pilih model yang paling sesuai dengan intensitas penggunaan harian Anda.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+        <!-- Card 1: Tera-P90 -->
+        <article class="bg-white/90 border border-sage/50 rounded-2xl overflow-hidden shadow-sm flex flex-col">
+          <div class="bg-hunter p-6 flex items-center justify-center">
+            <img src="../pictures/tera-p90.png" alt="OlyLife Tera-P90" class="h-44 object-contain rounded-lg bg-white p-3" />
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="text-xl font-bold text-pine">OlyLife Tera-P90</h3>
+              <span class="px-2.5 py-1 rounded-md bg-alabaster text-hunter text-xs font-semibold">Standar</span>
+            </div>
+            <p class="text-sm text-hunter mt-2">
+              Dirancang untuk perawatan kesehatan harian yang praktis bagi seluruh anggota keluarga di rumah.
+            </p>
+
+            <ul class="mt-5 space-y-2.5 text-sm text-pine flex-1">
+              <li class="flex items-start gap-2.5">
+                <svg class="w-5 h-5 text-fern shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span>Kombinasi gelombang Terahertz &amp; PEMF (Pulsed Electromagnetic Field)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-5 h-5 text-fern shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span>10 tingkat pengaturan intensitas energi yang mudah disesuaikan</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-5 h-5 text-fern shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span>Sesi terapi otomatis 30 menit cukup dari telapak kaki</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-5 h-5 text-fern shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span>Remote kontrol nirkabel &amp; layar indikator digital</span>
+              </li>
+            </ul>
+
+            <button
+              type="button"
+              data-wa-message="Halo Dorothea, saya ingin tanya harga dan detail pemesanan untuk OlyLife Tera-P90."
+              class="wa-cta mt-6 w-full py-3.5 px-5 rounded-xl bg-gold hover:bg-gold-dark text-pine font-bold text-sm transition cursor-pointer"
+            >
+              Tanya Harga Tera-P90
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 2: Tera-P90+ -->
+        <article class="bg-white border-2 border-fern rounded-2xl overflow-hidden shadow-md flex flex-col relative">
+          <div class="bg-gradient-to-r from-pine to-fern p-6 flex items-center justify-center relative">
+            <span class="absolute top-3.5 right-3.5 px-3 py-1 rounded-full bg-gold text-pine text-xs font-bold uppercase tracking-wide shadow">
+              Paling Diminati
+            </span>
+            <img src="../pictures/tera-p90-plus.png" alt="OlyLife Tera-P90+" class="h-44 object-contain rounded-lg bg-white p-3" />
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="text-xl font-bold text-pine">OlyLife Tera-P90+</h3>
+              <span class="px-2.5 py-1 rounded-md bg-fern/15 text-fern text-xs font-semibold">Pro / Upgrade</span>
+            </div>
+            <p class="text-sm text-hunter mt-2">
+              Versi penyempurnaan dengan jangkauan aksesori tambahan untuk terapi yang lebih menyeluruh dan terfokus.
+            </p>
+
+            <ul class="mt-5 space-y-2.5 text-sm text-pine flex-1">
+              <li class="flex items-start gap-2.5">
+                <svg class="w-5 h-5 text-fern shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span>Seluruh fitur inti Tera-P90 dengan output gelombang lebih stabil</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-5 h-5 text-fern shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span>Dilengkapi aksesori tambahan untuk area tubuh spesifik (pinggang/sendi)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-5 h-5 text-fern shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span>Ideal untuk kebutuhan pemulihan intensif dan penggunaan rutin berat</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-5 h-5 text-fern shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span>Prioritas pendampingan jadwal terapi bersama Dorothea</span>
+              </li>
+            </ul>
+
+            <button
+              type="button"
+              data-wa-message="Halo Dorothea, saya tertarik dengan OlyLife Tera-P90+. Boleh jelaskan keunggulan dan promonya?"
+              class="wa-cta mt-6 w-full py-3.5 px-5 rounded-xl bg-gold hover:bg-gold-dark text-pine font-bold text-sm shadow transition cursor-pointer"
+            >
+              Tanya Harga Tera-P90+
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== DUAL TECHNOLOGY ==================== -->
+  <section id="teknologi" class="scroll-mt-20py-14 sm:py-20 px-5 bg-white/60 border-y border-sage/40">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-semibold uppercase tracking-widest text-fern">Inovasi Inti</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-pine mt-1">Dual Technology: Terahertz &amp; PEMF</h2>
+        <p class="text-sm sm:text-base text-hunter mt-2">
+          Sinergi dua teknologi bio-energi non-invasif yang bekerja selaras dengan frekuensi alami tubuh manusia.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-alabaster/70 border border-sage/60 rounded-2xl p-6 sm:p-8">
+          <div class="w-12 h-12 rounded-xl bg-pine text-alabaster flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+            </svg>
+          </div>
+          <h3 class="text-lg sm:text-xl font-bold text-pine">Gelombang Terahertz (THz)</h3>
+          <p class="text-sm text-hunter mt-2.5 leading-relaxed">
+            Berada di antara frekuensi gelombang mikro dan inframerah jauh, gelombang Terahertz beresonansi dengan sel tubuh untuk membantu mengaktifkan sel yang melemah dan melancarkan mikrosirkulasi.
+          </p>
+          <ul class="mt-4 space-y-1.5 text-xs sm:text-sm text-pine font-medium">
+            <li>• Membantu menghangatkan jaringan dari dalam secara lembut</li>
+            <li>• Mendukung kelancaran sirkulasi darah perifer</li>
+            <li>• Membantu mengurangi rasa kaku dan dingin pada kaki</li>
+          </ul>
+        </div>
+
+        <div class="bg-alabaster/70 border border-sage/60 rounded-2xl p-6 sm:p-8">
+          <div class="w-12 h-12 rounded-xl bg-fern text-white flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 12h3l3-8 6 16 3-8h3"/>
+            </svg>
+          </div>
+          <h3 class="text-lg sm:text-xl font-bold text-pine">PEMF (Pulsed Electromagnetic Field)</h3>
+          <p class="text-sm text-hunter mt-2.5 leading-relaxed">
+            Meniru frekuensi medan magnet alami bumi untuk membantu mengisi ulang potensi listrik membran sel sehingga proses regenerasi dan metabolisme tubuh berjalan lebih optimal.
+          </p>
+          <ul class="mt-4 space-y-1.5 text-xs sm:text-sm text-pine font-medium">
+            <li>• Mendukung pemulihan kelelahan otot dan sendi</li>
+            <li>• Membantu meningkatkan kualitas istirahat dan tidur</li>
+            <li>• Menjaga keseimbangan bio-energi tubuh harian</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== HOW IT WORKS ==================== -->
+  <section id="cara-kerja" class="scroll-mt-20 py-14 sm:py-20 px-5">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-semibold uppercase tracking-widest text-fern">Mekanisme Terapi</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-pine mt-1">Bagaimana Ini Bekerja</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 relative">
+        <div class="bg-white/80 border border-sage/50 rounded-2xl p-6 text-center">
+          <div class="w-10 h-10 rounded-full bg-pine text-white font-bold text-sm flex items-center justify-center mx-auto mb-4">1</div>
+          <h3 class="font-bold text-pine text-base">Stimulasi Telapak Kaki</h3>
+          <p class="text-xs sm:text-sm text-hunter mt-2">Energi dipancarkan melalui titik meridian utama di kedua telapak kaki Anda.</p>
+        </div>
+
+        <div class="bg-white/80 border border-sage/50 rounded-2xl p-6 text-center">
+          <div class="w-10 h-10 rounded-full bg-hunter text-white font-bold text-sm flex items-center justify-center mx-auto mb-4">2</div>
+          <h3 class="font-bold text-pine text-base">Resonansi Seluler</h3>
+          <p class="text-xs sm:text-sm text-hunter mt-2">Gelombang Terahertz merambat ke atas dan beresonansi dengan molekul air dalam sel.</p>
+        </div>
+
+        <div class="bg-white/80 border border-sage/50 rounded-2xl p-6 text-center">
+          <div class="w-10 h-10 rounded-full bg-fern text-white font-bold text-sm flex items-center justify-center mx-auto mb-4">3</div>
+          <h3 class="font-bold text-pine text-base">Peningkatan Sirkulasi</h3>
+          <p class="text-xs sm:text-sm text-hunter mt-2">Aliran darah mikro menjadi lebih lancar dan distribusi oksigen ke jaringan meningkat.</p>
+        </div>
+
+        <div class="bg-white/80 border border-sage/50 rounded-2xl p-6 text-center">
+          <div class="w-10 h-10 rounded-full bg-pine text-white font-bold text-sm flex items-center justify-center mx-auto mb-4">4</div>
+          <h3 class="font-bold text-pine text-base">Pemulihan &amp; Relaksasi</h3>
+          <p class="text-xs sm:text-sm text-hunter mt-2">Tubuh terasa lebih hangat, ringan, dan bertenaga setelah sesi 30 menit.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== USAGE & SAFETY NOTICE ==================== -->
+  <section id="cara-pakai" class="scroll-mt-20 py-14 sm:py-20 px-5 bg-white/60 border-y border-sage/40">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-semibold uppercase tracking-widest text-fern">Panduan Penggunaan</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-pine mt-1">Cara Pakai &amp; Perhatian Keamanan</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
+        <!-- Left Checklist -->
+        <div class="md:col-span-7 bg-white border border-sage/50 rounded-2xl p-6 sm:p-8">
+          <h3 class="text-lg font-bold text-pine mb-4">Langkah Pemakaian Praktis (30 Menit)</h3>
+          <ol class="space-y-3.5 text-sm text-pine">
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-fern/15 text-fern font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">01</span>
+              <span>Minum 1 gelas air hangat sebelum memulai sesi untuk membantu hidrasi dan sirkulasi tubuh.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-fern/15 text-fern font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">02</span>
+              <span>Lepaskan alas kaki, kaus kaki, serta benda logam atau elektronik dari tubuh (jam tangan, ponsel, perhiasan).</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-fern/15 text-fern font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">03</span>
+              <span>Duduk santai di kursi dan letakkan kedua telapak kaki rata di atas permukaan panel alat.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-fern/15 text-fern font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">04</span>
+              <span>Nyalakan perangkat dan mulai dari level intensitas rendah (Level 1–3) bagi pengguna pemula.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-fern/15 text-fern font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">05</span>
+              <span>Setelah timer 30 menit selesai, minum kembali 1 gelas air hangat dan istirahat sejenak.</span>
+            </li>
+          </ol>
+        </div>
+
+        <!-- Right Contraindication Card -->
+        <div class="md:col-span-5 bg-pine text-alabaster rounded-2xl p-6 sm:p-8 shadow-sm">
+          <div class="inline-flex items-center gap-2 text-sage text-xs font-bold uppercase tracking-wider mb-3">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/>
+            </svg>
+            Kontraindikasi (Tidak Dianjurkan)
+          </div>
+          <h3 class="text-lg font-bold text-white mb-3">Siapa yang Tidak Boleh Menggunakan?</h3>
+          <ul class="space-y-2.5 text-sm text-alabaster/90">
+            <li>• Pengguna alat pacu jantung (pacemaker) atau implan elektronik medis.</li>
+            <li>• Ibu hamil dan wanita yang sedang menstruasi berat.</li>
+            <li>• Pasien dengan implan logam aktif di area tubuh tertentu (konsultasikan terlebih dahulu).</li>
+            <li>• Penderita demam tinggi akut atau luka terbuka pada telapak kaki.</li>
+          </ul>
+          <p class="mt-5 pt-4 border-t border-sage/25 text-xs text-sage">
+            Perangkat ini merupakan alat terapi kesehatan pendukung, bukan pengganti diagnosis atau tindakan medis dokter.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== HEALTH BENEFITS GRID ==================== -->
+  <section id="manfaat" class="scroll-mt-20 py-14 sm:py-20 px-5">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-semibold uppercase tracking-widest text-fern">Manfaat Utama</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-pine mt-1">Dukungan Kesehatan Menyeluruh</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+        <div class="bg-white/90 border border-sage/50 rounded-xl p-5">
+          <div class="w-9 h-9 rounded-lg bg-fern/15 text-fern flex items-center justify-center mb-3">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+          </div>
+          <h3 class="font-bold text-pine text-sm">Melancarkan Peredaran Darah</h3>
+          <p class="text-xs text-hunter mt-1.5 leading-relaxed">Membantu mengurangi keluhan tangan dan kaki sering kesemutan atau terasa dingin.</p>
+        </div>
+
+        <div class="bg-white/90 border border-sage/50 rounded-xl p-5">
+          <div class="w-9 h-9 rounded-lg bg-fern/15 text-fern flex items-center justify-center mb-3">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
+          </div>
+          <h3 class="font-bold text-pine text-sm">Kualitas Tidur Lebih Nyenyak</h3>
+          <p class="text-xs text-hunter mt-1.5 leading-relaxed">Membantu merilekskan sistem saraf sehingga tidur lebih dalam dan bangun lebih segar.</p>
+        </div>
+
+        <div class="bg-white/90 border border-sage/50 rounded-xl p-5">
+          <div class="w-9 h-9 rounded-lg bg-fern/15 text-fern flex items-center justify-center mb-3">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <h3 class="font-bold text-pine text-sm">Meredakan Pegal &amp; Nyeri Sendi</h3>
+          <p class="text-xs text-hunter mt-1.5 leading-relaxed">Efek hangat bio-energi membantu mengendurkan otot tegang pada pinggang, lutut, dan bahu.</p>
+        </div>
+
+        <div class="bg-white/90 border border-sage/50 rounded-xl p-5">
+          <div class="w-9 h-9 rounded-lg bg-fern/15 text-fern flex items-center justify-center mb-3">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+          </div>
+          <h3 class="font-bold text-pine text-sm">Mendukung Metabolisme</h3>
+          <p class="text-xs text-hunter mt-1.5 leading-relaxed">Membantu proses detoksifikasi alami tubuh melalui keringat dan mikrosirkulasi sel.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TESTIMONIALS (NEW TAB) ==================== -->
+  <section id="testimoni" class="scroll-mt-20 py-14 sm:py-20 px-5 bg-white/60 border-y border-sage/40">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-semibold uppercase tracking-widest text-fern">Pengalaman Pengguna</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-pine mt-1">Testimoni dari YouTube &amp; TikTok</h2>
+        <p class="text-sm sm:text-base text-hunter mt-2">
+          Klik kartu testimoni di bawah untuk menonton ulasan pengguna langsung di tab baru.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Testimonial 1 -->
+        <a
+          href="https://www.youtube.com/results?search_query=olylife+tera+p90+testimoni+indonesia"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="group bg-white border border-sage/50 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition flex flex-col"
+        >
+          <div class="h-36 bg-gradient-to-br from-pine to-hunter flex items-center justify-center relative">
+            <span class="w-12 h-12 rounded-full bg-white/95 text-pine flex items-center justify-center shadow group-hover:scale-110 transition">
+              <svg class="w-5 h-5 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </span>
+            <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded bg-black/40 text-white text-[11px] font-medium">YouTube</span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <p class="text-sm text-pine leading-relaxed">
+              "Setelah rutin terapi 30 menit pagi dan malam, keluhan kebas di telapak kaki jauh berkurang dan tidur lebih nyenyak."
+            </p>
+            <div class="mt-4 pt-3 border-t border-alabaster flex items-center justify-between text-xs text-hunter font-medium">
+              <span>Pengguna Tera-P90 • Jakarta</span>
+              <span class="text-fern group-hover:underline">Tonton &rarr;</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Testimonial 2 -->
+        <a
+          href="https://www.tiktok.com/search?q=olylife%20tera%20p90%20testimoni"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="group bg-white border border-sage/50 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition flex flex-col"
+        >
+          <div class="h-36 bg-gradient-to-br from-hunter to-fern flex items-center justify-center relative">
+            <span class="w-12 h-12 rounded-full bg-white/95 text-pine flex items-center justify-center shadow group-hover:scale-110 transition">
+              <svg class="w-5 h-5 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </span>
+            <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded bg-black/40 text-white text-[11px] font-medium">TikTok</span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <p class="text-sm text-pine leading-relaxed">
+              "Orang tua di rumah paling suka pakai alat ini karena praktis tanpa obat dan badan langsung terasa hangat berkeringat."
+            </p>
+            <div class="mt-4 pt-3 border-t border-alabaster flex items-center justify-between text-xs text-hunter font-medium">
+              <span>Pengguna Tera-P90+ • Surabaya</span>
+              <span class="text-fern group-hover:underline">Tonton &rarr;</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Testimonial 3 -->
+        <a
+          href="https://www.youtube.com/results?search_query=olylife+tera+p90+plus+review"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="group bg-white border border-sage/50 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition flex flex-col"
+        >
+          <div class="h-36 bg-gradient-to-br from-pine to-fern flex items-center justify-center relative">
+            <span class="w-12 h-12 rounded-full bg-white/95 text-pine flex items-center justify-center shadow group-hover:scale-110 transition">
+              <svg class="w-5 h-5 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </span>
+            <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded bg-black/40 text-white text-[11px] font-medium">YouTube</span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <p class="text-sm text-pine leading-relaxed">
+              "Pemulihan pinggang setelah duduk kerja seharian jadi jauh lebih cepat sejak menggunakan paket Tera-P90+."
+            </p>
+            <div class="mt-4 pt-3 border-t border-alabaster flex items-center justify-between text-xs text-hunter font-medium">
+              <span>Pengguna Tera-P90+ • Bandung</span>
+              <span class="text-fern group-hover:underline">Tonton &rarr;</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FAQ ACCORDION ==================== -->
+  <section id="faq" class="scroll-mt-20 py-14 sm:py-20 px-5">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-10">
+        <span class="text-xs font-semibold uppercase tracking-widest text-fern">Pertanyaan Umum</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-pine mt-1">Tanya Jawab Seputar OlyLife</h2>
+      </div>
+
+      <div class="space-y-3" id="faq-container">
+        <!-- FAQ 1 -->
+        <div class="bg-white border border-sage/50 rounded-xl overflow-hidden">
+          <button type="button" class="faq-toggle w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-semibold text-sm sm:text-base text-pine cursor-pointer" aria-expanded="false">
+            <span>Apa perbedaan utama antara OlyLife Tera-P90 dan Tera-P90+?</span>
+            <svg class="faq-icon w-5 h-5 text-fern shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="faq-content hidden px-5 pb-4 text-sm text-hunter leading-relaxed border-t border-alabaster pt-3">
+            Tera-P90 berfokus pada terapi utama melalui telapak kaki untuk pemakaian harian keluarga. Sedangkan Tera-P90+ merupakan versi upgrade yang dilengkapi aksesori tambahan untuk menjangkau area tubuh tertentu secara lebih terfokus.
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="bg-white border border-sage/50 rounded-xl overflow-hidden">
+          <button type="button" class="faq-toggle w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-semibold text-sm sm:text-base text-pine cursor-pointer" aria-expanded="false">
+            <span>Berapa lama durasi dan frekuensi terapi yang dianjurkan setiap hari?</span>
+            <svg class="faq-icon w-5 h-5 text-fern shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="faq-content hidden px-5 pb-4 text-sm text-hunter leading-relaxed border-t border-alabaster pt-3">
+            Satu sesi standar berdurasi 30 menit. Untuk penggunaan awal, dianjurkan 1–2 kali sehari (pagi dan sore/malam) dengan jeda minimal 4 jam antar sesi, serta diimbangi minum air hangat sebelum dan sesudahnya.
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="bg-white border border-sage/50 rounded-xl overflow-hidden">
+          <button type="button" class="faq-toggle w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-semibold text-sm sm:text-base text-pine cursor-pointer" aria-expanded="false">
+            <span>Apakah pembelian melalui Dorothea mendapatkan garansi resmi?</span>
+            <svg class="faq-icon w-5 h-5 text-fern shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="faq-content hidden px-5 pb-4 text-sm text-hunter leading-relaxed border-t border-alabaster pt-3">
+            Ya. Setiap unit yang dipesan merupakan produk original OlyLife Indonesia dengan garansi resmi pabrik serta pendampingan panduan penggunaan langsung oleh Dorothea.
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="bg-white border border-sage/50 rounded-xl overflow-hidden">
+          <button type="button" class="faq-toggle w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-semibold text-sm sm:text-base text-pine cursor-pointer" aria-expanded="false">
+            <span>Apakah alat ini terasa menyetrum atau panas berlebihan saat dipakai?</span>
+            <svg class="faq-icon w-5 h-5 text-fern shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="faq-content hidden px-5 pb-4 text-sm text-hunter leading-relaxed border-t border-alabaster pt-3">
+            Tidak menyetrum. Permukaan pelat tetap pada suhu normal, namun tubuh Anda akan merasakan sensasi hangat alami dari dalam ke luar akibat resonansi sel dan kelancaran sirkulasi darah.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BOTTOM CTA & FOOTER ==================== -->
+  <section class="bg-pine text-alabaster py-14 px-5 text-center">
+    <div class="max-w-2xl mx-auto">
+      <h2 class="text-2xl sm:text-3xl font-bold text-white">Siap Memulai Perjalanan Kesehatan Anda?</h2>
+      <p class="text-sm sm:text-base text-alabaster/85 mt-3">
+        Hubungi Dorothea sekarang untuk konsultasi gratis, informasi promo terbaru, dan pengiriman ke seluruh Indonesia.
+      </p>
+      <button
+        type="button"
+        data-wa-message="Halo Dorothea, saya ingin konsultasi dan mengetahui promo terbaru OlyLife Tera-P90 / P90+."
+        class="wa-cta mt-7 inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-gold hover:bg-hunter text-white font-semibold text-sm sm:text-base shadow-lg transition cursor-pointer"
+      >
+        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20.52 3.48A11.86 11.86 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.74 1.46h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.47-8.41ZM12.08 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 7c0 5.45-4.44 9.88-9.87 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+        </svg>
+        Hubungi Dorothea di WhatsApp
+      </button>
+    </div>
+  </section>
+
+  <footer class="bg-pine border-t border-sage/20 text-sage py-8 px-5 text-xs">
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+      <div>
+        <p class="font-bold text-white text-sm">OlyLife Indonesia — Dorothea</p>
+        <p class="mt-1">Konsultan &amp; Distributor Resmi Perangkat Terapi Terahertz &amp; PEMF</p>
+      </div>
+      <p>&copy; 2026 OlyLife Dorothea. Hak Cipta Dilindungi.</p>
+    </div>
+  </footer>
+
+  <!-- Sticky Bottom-Right WhatsApp Button -->
+  <button
+    type="button"
+    data-wa-message="Halo Dorothea, saya mengunjungi website OlyLife Anda dan ingin berkonsultasi."
+    aria-label="Chat WhatsApp dengan Dorothea"
+    class="wa-cta fixed bottom-5 right-5 z-50 w-13 h-13 rounded-full bg-fern hover:bg-hunter text-white shadow-xl flex items-center justify-center transition hover:scale-105 cursor-pointer"
+  >
+    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.74 1.46h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.47-8.41ZM12.08 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 7c0 5.45-4.44 9.88-9.87 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+    </svg>
+  </button>
+
+  <!-- JavaScript for WhatsApp Redirects & FAQ Accordion -->
+  <script src="./js/main.js"></script>
+</body>
+</html>
